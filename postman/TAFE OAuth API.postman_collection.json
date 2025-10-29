@@ -1,0 +1,189 @@
+{
+	"info": {
+		"_postman_id": "4f9f1507-c399-413b-97e2-b0f37f541859",
+		"name": "TAFE OAuth API",
+		"description": "Collection for TAFE OAuth API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "30822839"
+	},
+	"item": [
+		{
+			"name": "Get Access Token",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							""
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "RNP#%qwsdr0251",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "QWSDR0251",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": ""
+				},
+				"url": {
+					"raw": "https://qasupplws01.tafechannel.com/tfexVI624?client_id=60a1137bbf3b4d21b885939acf6c5271&client_secret=aa95fbbc815c438e9e68fb1c0ac3eee3",
+					"protocol": "https",
+					"host": [
+						"qasupplws01",
+						"tafechannel",
+						"com"
+					],
+					"path": [
+						"tfexVI624"
+					],
+					"query": [
+						{
+							"key": "client_id",
+							"value": "60a1137bbf3b4d21b885939acf6c5271"
+						},
+						{
+							"key": "client_secret",
+							"value": "aa95fbbc815c438e9e68fb1c0ac3eee3"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Invoice API",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "1e7897566b1c48cfbe21b102227065bbdcda3f9dcf064d9d8af2a8fd7b229940",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"document\": {\r\n    \"data\": [\r\n      {\r\n        \"File\": \"\",\r\n        \"Invoice\": [\r\n          {\r\n            \"Vendor Code\": \"DS0000\",\r\n            \"Vendor GST\": \"55ABNPN2537M1ZB\",\r\n            \"Destination GST\": \"GGAAACT2761Q1Z1\",\r\n            \"Delivery Location Code\": \"1125\",\r\n            \"Invoice Number\": \"1795/2023-24\",\r\n            \"Invoice Date\": \"12.08.2023\",\r\n            \"PO Number\": \"1250002326\",\r\n            \"Total Invoice Amount\": \"32394.92\",\r\n            \"CGST Total Amount\": \"17295.53\",\r\n            \"SGST Total Amount\": \"17295.53\",\r\n            \"IGST Total Amount\": \"0.00\",\r\n            \"TCS\": \"0.00\",\r\n            \"LineItems\": [\r\n              {\r\n                \"Material Code\": \"0715682M01\",\r\n                \"HSN/SAC\": \"87089900\",\r\n                \"Quantity\": \"350\",\r\n                \"UOM\": \"NOS\",\r\n                \"Rate\": \"23.00\",\r\n                \"Basic Value\": \"8050.00\",\r\n                \"CGST Amount\": \"0.00\",\r\n                \"SGST Amount\": \"2470.79\",\r\n                \"IGST Amount\": \"0.00\",\r\n                \"Packing Charge\": \"0.00\",\r\n                \"Freight Charge\": \"0.00\"\r\n              },\r\n              {\r\n                \"Material Code\": \"0715689M01\",\r\n                \"HSN/SAC\": \"87089900\",\r\n                \"Quantity\": \"500\",\r\n                \"UOM\": \"NOS\",\r\n                \"Rate\": \"12.96\",\r\n                \"Basic Value\": \"6480.00\",\r\n                \"CGST Amount\": \"2470.79\",\r\n                \"SGST Amount\": \"2470.79\",\r\n                \"IGST Amount\": \"0.00\",\r\n                \"Packing Charge\": \"0.00\",\r\n                \"Freight Charge\": \"0.00\"\r\n              },\r\n              {\r\n                \"Material Code\": \"1849C00601\",\r\n                \"HSN/SAC\": \"87089900\",\r\n                \"Quantity\": \"20\",\r\n                \"UOM\": \"NOS\",\r\n                \"Rate\": \"38.74\",\r\n                \"Basic Value\": \"774.80\",\r\n                \"CGST Amount\": \"2470.79\",\r\n                \"SGST Amount\": \"2470.79\",\r\n                \"IGST Amount\": \"0.00\",\r\n                \"Packing Charge\": \"0.00\",\r\n                \"Freight Charge\": \"0.00\"\r\n              },\r\n              {\r\n                \"Material Code\": \"4246073M01\",\r\n                \"HSN/SAC\": \"87089900\",\r\n                \"Quantity\": \"3000\",\r\n                \"UOM\": \"NOS\",\r\n                \"Rate\": \"1.51\",\r\n                \"Basic Value\": \"4530.00\",\r\n                \"CGST Amount\": \"2470.79\",\r\n                \"SGST Amount\": \"2470.79\",\r\n                \"IGST Amount\": \"0.00\",\r\n                \"Packing Charge\": \"0.00\",\r\n                \"Freight Charge\": \"0.00\"\r\n              },\r\n              {\r\n                \"Material Code\": \"4255689M03\",\r\n                \"HSN/SAC\": \"87089900\",\r\n                \"Quantity\": \"63\",\r\n                \"UOM\": \"NOS\",\r\n                \"Rate\": \"36.38\",\r\n                \"Basic Value\": \"2291.94\",\r\n                \"CGST Amount\": \"2470.79\",\r\n                \"SGST Amount\": \"2470.79\",\r\n                \"IGST Amount\": \"0.00\",\r\n                \"Packing Charge\": \"0.00\",\r\n                \"Freight Charge\": \"0.00\"\r\n              },\r\n              {\r\n                \"Material Code\": \"1416C00102\",\r\n                \"HSN/SAC\": \"87089900\",\r\n                \"Quantity\": \"200\",\r\n                \"UOM\": \"NOS\",\r\n                \"Rate\": \"22.23\",\r\n                \"Basic Value\": \"4446.00\",\r\n                \"CGST Amount\": \"2470.79\",\r\n                \"SGST Amount\": \"2470.79\",\r\n                \"IGST Amount\": \"0.00\",\r\n                \"Packing Charge\": \"0.00\",\r\n                \"Freight Charge\": \"0.00\"\r\n              },\r\n              {\r\n                \"Material Code\": \"4255794M92\",\r\n                \"HSN/SAC\": \"87089900\",\r\n                \"Quantity\": \"28\",\r\n                \"UOM\": \"NOS\",\r\n                \"Rate\": \"31.45\",\r\n                \"Basic Value\": \"880.60\",\r\n                \"CGST Amount\": \"2470.79\",\r\n                \"SGST Amount\": \"2470.79\",\r\n                \"IGST Amount\": \"0.00\",\r\n                \"Packing Charge\": \"0.00\",\r\n                \"Freight Charge\": \"0.00\"\r\n              }\r\n            ]\r\n          }\r\n        ]\r\n      }\r\n    ]\r\n  }\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://qasupplws01.tafechannel.com/tfexVI625",
+					"protocol": "https",
+					"host": [
+						"qasupplws01",
+						"tafechannel",
+						"com"
+					],
+					"path": [
+						"tfexVI625"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Invoice Cancellation",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "1e7897566b1c48cfbe21b102227065bbdcda3f9dcf064d9d8af2a8fd7b229940",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"invoiceCancellationReq\": {\r\n    \"keyId\": \"RA270419$1010012704$647536525317$23102023\",\r\n    \"vendorCode\": \"RA270419\",\r\n    \"invoiceNumber\": \"647536525317\",\r\n    \"invoiceDate\": \"23.10.2023\",\r\n    \"PONumber\": \"1010012704\",\r\n    \"deliveryLocationCode\": \"1100\",\r\n    \"cancellationReason\": \"Invoice IRN cancelled\"\r\n  }\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://qasupplws01.tafechannel.com/tfexVI626",
+					"protocol": "https",
+					"host": [
+						"qasupplws01",
+						"tafechannel",
+						"com"
+					],
+					"path": [
+						"tfexVI626"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"variable": [
+		{
+			"key": "client_id",
+			"value": ""
+		},
+		{
+			"key": "client_secret",
+			"value": ""
+		},
+		{
+			"key": "username",
+			"value": ""
+		},
+		{
+			"key": "password",
+			"value": ""
+		},
+		{
+			"key": "access_token",
+			"value": ""
+		}
+	]
+}
